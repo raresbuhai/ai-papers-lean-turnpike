@@ -20,7 +20,7 @@ project:
     proves all of this, including the ellipsoid method, LLL reduction and the facts on number
     fields that the accompanying paper cites. Polynomial time is that of cslib-frontier on CSLib's
     multitape Turing machines. The result, the proofs, the formalization and the paper were
-    produced by AI models (GPT and Claude), prompted by Rares-Darius Buhai.
+    produced by AI models (GPT-6.2 Astra and Claude Opus 5.5), prompted by Rares-Darius Buhai.
   authors:
     - "Rares-Darius Buhai"
   license: "Apache-2.0"
