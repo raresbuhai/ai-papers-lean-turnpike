@@ -1,0 +1,194 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The exact turnpike problem in polynomial time"
+  description: >-
+    The turnpike problem, also called the partial digest problem, asks for the positions of points
+    on a line given the multiset of their pairwise distances. This formalization proves that it can
+    be solved in deterministic polynomial time when the distances are given in binary, also when
+    points may coincide. One deterministic multitape Turing machine lists, in time polynomial in the
+    length of the encoded input, every normalized realization of an arbitrary list of natural
+    numbers (every finite multiset of reals with least point 0 whose distance multiset is the
+    list), each exactly once (Turnpike.enumeration). As a consequence, deciding whether a list of
+    natural numbers is the distance multiset of some finite multiset of reals is in P
+    (Turnpike.realizable_mem_P). Earlier exact algorithms take exponential time in the worst case,
+    or time polynomial in the largest distance rather than in its bit length. The algorithm
+    restricts a semidefinite system with the ellipsoid method and lattice basis reduction, computes
+    a span of polynomials whose dimension is logarithmic in the number of points, and decodes the
+    realizations from it with exact linear algebra and integer root finding; the formalization
+    proves all of this, including the ellipsoid method, LLL reduction and the facts on number
+    fields that the accompanying paper cites. Polynomial time is that of cslib-frontier on CSLib's
+    multitape Turing machines. The result, the proofs, the formalization and the paper were
+    produced by AI models (GPT and Claude), prompted by Rares-Darius Buhai.
+  authors:
+    - "Rares-Darius Buhai"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Rares-Darius Buhai"
+
+classification:
+  arxiv: ["cs.DS", "cs.CC", "cs.CG"]
+  msc2020: ["68W40", "68Q25", "68U05", "90C22", "12D05", "92D20"]
+
+sources:
+  - title: >-
+      The exact turnpike problem in polynomial time (the paper in Turnpike/paper/ of this
+      repository)
+    type: original-proof
+    relationship: other
+    location: "Turnpike/paper/main.pdf in this repository"
+    note: >-
+      The result is first presented here. GPT (OpenAI) found it and proved it in preliminary
+      manuscripts that are not published. Claude (Anthropic) formalized it and then wrote the
+      paper from the formalization.
+  - title: "Reconstructing sets from interpoint distances (extended abstract)"
+    authors: ["S. S. Skiena", "W. D. Smith", "P. Lemke"]
+    type: paper
+    location: "Proc. 6th Annual Symposium on Computational Geometry (1990), 332–339"
+    relationship: background
+    note: "Names the turnpike problem and gives the backtracking algorithm."
+  - title: "Reconstructing sets from interpoint distances"
+    authors: ["P. Lemke", "S. S. Skiena", "W. D. Smith"]
+    type: paper
+    location: >-
+      Discrete and Computational Geometry: The Goodman–Pollack Festschrift, Algorithms and
+      Combinatorics 25, Springer (2003), 597–631
+    relationship: background
+    note: "Survey of the problem and its pseudo-polynomial algorithm."
+  - title: "The structure of homometric sets"
+    authors: ["J. Rosenblatt", "P. D. Seymour"]
+    type: paper
+    location: "SIAM J. Algebraic Discrete Methods 3 (1982), 343–350"
+    relationship: background
+    note: "Characterizes sets with the same distances by factorizations of polynomials."
+  - title: >-
+      On the complexity of inverting the autocorrelation function of a finite integer sequence,
+      and the problem of locating n points on a line, given the (n choose 2) unlabelled distances
+      between them
+    authors: ["P. Lemke", "M. Werman"]
+    type: paper
+    location: "IMA Preprint Series 453, University of Minnesota (1988)"
+    relationship: background
+    note: "The factoring algorithm, polynomial in the largest distance."
+  - title: "An exponential example for a partial digest mapping algorithm"
+    authors: ["Z. Zhang"]
+    type: paper
+    location: "J. Comput. Biol. 1 (1994), 235–239"
+    relationship: background
+    note: "Exponential worst case of backtracking."
+  - title: "Homometric structures"
+    authors: ["A. L. Patterson"]
+    type: paper
+    location: "Nature 143 (1939), 939–940"
+    relationship: background
+    note: "Origin of the problem in X-ray crystallography."
+  - title: "The chords' problem"
+    authors: ["A. Daurat", "Y. Gérard", "M. Nivat"]
+    type: paper
+    location: "Theoret. Comput. Sci. 282 (2002), 319–336"
+    relationship: background
+    note: >-
+      A polynomial-time algorithm for a related problem, sometimes cited as one for the partial
+      digest problem; see the next source.
+  - title: "Some necessary clarifications about the chords' problem and the partial digest problem"
+    authors: ["A. Daurat", "Y. Gérard", "M. Nivat"]
+    type: paper
+    location: "Theoret. Comput. Sci. 347 (2005), 432–436"
+    relationship: background
+    note: "Explains that the 2002 algorithm uses a different encoding of the data."
+  - title: "Geometric Algorithms and Combinatorial Optimization"
+    authors: ["M. Grötschel", "L. Lovász", "A. Schrijver"]
+    type: book
+    location: "Springer (1988)"
+    relationship: background
+    note: >-
+      The ellipsoid method with rounding, which the paper cites and the formalization proves in
+      its own rounded variant.
+  - title: "Factoring polynomials with rational coefficients"
+    authors: ["A. K. Lenstra", "H. W. Lenstra Jr.", "L. Lovász"]
+    type: paper
+    location: "Math. Ann. 261 (1982), 515–534"
+    relationship: background
+    note: >-
+      Lattice basis reduction, which the paper cites and the formalization proves in a rational
+      inner product.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Both main statements of the paper are formalized and proved: Theorem 1.1 (enumeration of all
+    normalized realizations in polynomial time) as Turnpike.enumeration and Corollary 1.2 (the
+    decision problem is in P) as Turnpike.realizable_mem_P. The formalization also proves the
+    results the paper cites: the ellipsoid method with rounding, LLL reduction, exact rational
+    linear algebra, integer roots of rational polynomials, and the facts on number fields. Nothing
+    is assumed. Polynomial time is measured on CSLib's deterministic multitape Turing machines, as
+    defined in cslib-frontier, with instances and outputs encoded in binary.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: other
+      models: ["GPT-6.2 Astra (OpenAI)"]
+      framework: "n/a"
+      tool_setup: >-
+        Prompted by Rares-Darius Buhai, GPT found the result and proved it in preliminary informal
+        manuscripts, which are not published.
+      cost:
+        spend_usd: "not tracked"
+      prompting_notes: "n/a"
+    - method: agent
+      models: ["Claude Opus 5.5 (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        Claude agents formalized the manuscripts in Lean 4 with the Lean toolchain, Mathlib, CSLib
+        and cslib-frontier, filling gaps and in places changing the arguments or strengthening the
+        statements, and then wrote the paper from the formalization.
+      cost:
+        spend_usd: "not tracked"
+      prompting_notes: "n/a"
+  spend_usd: "not tracked"
+  notes: >-
+    Written by AI models, prompted by Rares-Darius Buhai. GPT (OpenAI) found the result and proved
+    it informally. Claude (Anthropic) formalized it in Lean, filling gaps and in places changing
+    the arguments, and wrote the paper from the formalization.
+
+fidelity:
+  divergences: >-
+    None in the statements: the theorem and the corollary of the paper are those of
+    Turnpike/Challenge.lean. The paper cites the ellipsoid method with rounding, LLL reduction,
+    exact rational linear algebra, integer root finding and standard facts on number fields; the
+    formalization proves them, with its own rounded variant of the ellipsoid method and integer
+    roots found by lifting digits rather than by factorization. Some arguments are organized
+    differently; Turnpike/README.md and Appendix B of the paper list these differences.
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    Rares-Darius Buhai reviewed and approved the formal statements in Turnpike/Challenge.lean. The
+    proofs are checked by Lean's kernel, and lake comparator checks that they prove exactly these
+    statements with the standard axioms. No person has independently refereed the paper or the
+    proofs.
+
+alignment:
+  namespace: "Turnpike"
+  statements:
+    - source: "Theorem 1.1 (Enumeration)"
+      lean: "Turnpike.enumeration"
+      module: "Turnpike.Challenge"
+      status: "proved"
+      note: "Proved in Turnpike.Solution."
+    - source: "Corollary 1.2 (Decision)"
+      lean: "Turnpike.realizable_mem_P"
+      module: "Turnpike.Challenge"
+      status: "proved"
+      note: "Proved in Turnpike.Solution."
+
+acknowledgements: >-
+  Built on Mathlib, CSLib and cslib-frontier. The binary encodings in Background/Encoding.lean are
+  adapted from cslib-frontier's comparator statements by Christian Reitwiessner and Samuel
+  Schlesinger.

@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Turnpike.Challenge",
+  "solution_module": "Turnpike.Solution",
+  "theorem_names": [
+    "Turnpike.enumeration",
+    "Turnpike.realizable_mem_P"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
