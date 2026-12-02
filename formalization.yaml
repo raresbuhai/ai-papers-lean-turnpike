@@ -39,9 +39,9 @@ sources:
     relationship: other
     location: "Turnpike/paper/main.pdf in this repository"
     note: >-
-      The result is first presented here. GPT (OpenAI) found it and proved it in preliminary
-      manuscripts that are not published. Claude (Anthropic) formalized it and then wrote the
-      paper from the formalization.
+      The result is first presented here. GPT-6.2 Astra (OpenAI) found it and proved it in
+      preliminary manuscripts that are not published. Claude Opus 5.5 (Anthropic) formalized it
+      and then wrote the paper from the formalization.
   - title: "Reconstructing sets from interpoint distances (extended abstract)"
     authors: ["S. S. Skiena", "W. D. Smith", "P. Lemke"]
     type: paper
@@ -152,9 +152,9 @@ automation:
       prompting_notes: "n/a"
   spend_usd: "not tracked"
   notes: >-
-    Written by AI models, prompted by Rares-Darius Buhai. GPT (OpenAI) found the result and proved
-    it informally. Claude (Anthropic) formalized it in Lean, filling gaps and in places changing
-    the arguments, and wrote the paper from the formalization.
+    Written by AI models, prompted by Rares-Darius Buhai. GPT-6.2 Astra (OpenAI) found the result
+    and proved it informally. Claude Opus 5.5 (Anthropic) formalized it in Lean, filling gaps and
+    in places changing the arguments, and wrote the paper from the formalization.
 
 fidelity:
   divergences: >-

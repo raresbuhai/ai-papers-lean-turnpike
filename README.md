@@ -3,11 +3,11 @@
 [![CI](https://github.com/raresbuhai/ai-papers-lean-turnpike/actions/workflows/ci.yml/badge.svg)](https://github.com/raresbuhai/ai-papers-lean-turnpike/actions/workflows/ci.yml)
 
 A result in theoretical computer science, with a paper and a Lean 4 formalization, written by AI
-models, prompted by [Rares-Darius Buhai](https://raresbuhai.com/). GPT (OpenAI) found the result
-and proved it in a preliminary manuscript that is not included here. Claude (Anthropic) formalized
-the manuscript in Lean, filling gaps and in places changing the arguments or strengthening the
-statements, and then wrote the paper from the formalization. The result is available to anyone who
-wants to use it, under a permissive license.
+models, prompted by [Rares-Darius Buhai](https://raresbuhai.com/). GPT-6.2 Astra (OpenAI) found the
+result and proved it in a preliminary manuscript that is not included here. Claude Opus 5.5
+(Anthropic) formalized the manuscript in Lean, filling gaps and in places changing the arguments or
+strengthening the statements, and then wrote the paper from the formalization. The result is
+available to anyone who wants to use it, under a permissive license.
 
 ## The result
 
