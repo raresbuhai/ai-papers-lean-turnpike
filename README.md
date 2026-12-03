@@ -82,6 +82,17 @@ lake comparator --inadvisably-no-sandbox --config comparator.json
 build in. The sandbox only exists on Linux and protects against malicious code in the project being
 checked. CI runs the same command on each push.
 
+## Registration and publication
+
+* **Palomar.** Commit
+  [`1a03f0e`](https://github.com/raresbuhai/ai-papers-lean-turnpike/tree/1a03f0e8c95746a3fcf8a9befcc67a5ae8bc77ba)
+  (tag `palomar-v1`) is registered in the [Palomar registry](https://palomar-registry.org/) as
+  [PALOMAR-2026-12-03-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000064&version=1).
+  Palomar checked it with `lake comparator` and the independent kernels NanoDa and con-ron. The
+  commits after it change only the README and the paper's title footnote, not the Lean files.
+* **Hexagon.** The paper is on Hexagon as
+  [hexagon:2612.00321](https://hexagonmath.org/2612.00321).
+
 ## License
 
 The Lean files are under Apache-2.0, see [LICENSE](LICENSE). The paper (`Turnpike/paper/`) is
