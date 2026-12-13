@@ -33,11 +33,11 @@ classification:
 
 sources:
   - title: >-
-      The exact turnpike problem in polynomial time (the paper in Turnpike/paper/ of this
+      The exact turnpike problem in polynomial time (the paper in paper/ of this
       repository)
     type: original-proof
     relationship: other
-    location: "Turnpike/paper/main.pdf in this repository"
+    location: "paper/main.pdf in this repository"
     note: >-
       The result is first presented here. GPT-6.2 Astra (OpenAI) found it and proved it in
       preliminary manuscripts that are not published. Claude Opus 5.5 (Anthropic) formalized it

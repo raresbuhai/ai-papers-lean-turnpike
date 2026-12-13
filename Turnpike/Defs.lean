@@ -23,7 +23,7 @@ constants `c_L`, `s₀` and the bound on the dimension) are in `Turnpike/DefsM.l
 
 Section, statement and equation numbers refer to the paper
 *The exact turnpike problem in polynomial time*
-(`Turnpike/paper/main.pdf`).
+(`paper/main.pdf`).
 
 * **Instance data** (§3): the number of points `numPoints`, the diameter `diam`, the candidate
   sites `candSet` (the set `C`), the polynomial `hPoly` (`h`, equation (3.1)).

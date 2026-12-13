@@ -37,7 +37,7 @@ imports only Mathlib and CSLib, and restates the definitions the statements use.
 them from [Model.lean](Model.lean), [Background/Encoding.lean](../Background/Encoding.lean) and
 cslib-frontier, and `lake comparator` checks that the restated definitions are identical to
 these.
-The paper [paper/main.pdf](paper/main.pdf) (LaTeX source in [paper/](paper/)) was written after
+The paper [paper/main.pdf](../paper/main.pdf) (LaTeX source in [paper/](../paper/)) was written after
 the formalization, in the style of a submission. It cites known results (the ellipsoid method,
 lattice basis reduction, standard facts on number fields, finding integer roots) and proves the
 new parts; the formalization proves everything,

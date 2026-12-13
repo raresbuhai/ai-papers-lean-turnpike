@@ -20,7 +20,7 @@ has exactly these distances.
 * `Turnpike/Solution.lean`: the statements, proved with the standard axioms only.
 * `comparator.json` (at the repository root): tells `lake comparator` which theorems to compare.
 
-The development (numbers refer to the paper, `Turnpike/paper/main.pdf`):
+The development (numbers refer to the paper, `paper/main.pdf`):
 
 * `Defs.lean`, `DefsM.lean`: the objects of the proof (the polynomial `h`, the candidate sites `C`,
   realizing polynomials with multiplicities, residues, the semidefinite system `𝒜`, the bound

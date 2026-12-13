@@ -17,8 +17,8 @@ deterministic algorithm lists every solution up to translation in time polynomia
 length. Earlier exact algorithms take exponential time in the worst case, or time polynomial in the
 largest distance but not in its bit length.
 
-* The paper: [Turnpike/paper/main.pdf](Turnpike/paper/main.pdf) (LaTeX source in
-  [Turnpike/paper/](Turnpike/paper/)).
+* The paper: [paper/main.pdf](paper/main.pdf) (LaTeX source in
+  [paper/](paper/)).
 * What is proved, how it differs from the paper, and a map of the proof:
   [Turnpike/README.md](Turnpike/README.md).
 
@@ -38,9 +38,9 @@ machines. Mathlib is pinned at the commit that cslib-frontier uses.
 ## Layout
 
 ```
+paper/                      the paper: LaTeX source and the compiled PDF
 Turnpike/
   README.md                 what is proved, how it differs from the paper, a map of the files
-  paper/                    the paper: LaTeX source and the compiled PDF
   Challenge.lean            the main results, stated without proof, with every definition they use
   Model.lean                the definitions the statements use, for the proof
   Solution.lean             the same statements, proved
@@ -89,12 +89,14 @@ checked. CI runs the same command on each push.
   (tag `palomar-v1`) is registered in the [Palomar registry](https://palomar-registry.org/) as
   [PALOMAR-2026-12-03-000064, version 1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000064&version=1).
   Palomar checked it with `lake comparator` and the independent kernels NanoDa and con-ron. The
-  commits after it change only the README and the paper's title footnote, not the Lean files.
+  commits after it change no Lean code, only documentation: the README, the paper's title
+  footnote, and the paper's location (moved from `Turnpike/paper/` to `paper/`, with the links and
+  comments that point to it).
 * **Hexagon.** The paper is on Hexagon as
   [hexagon:2612.00321](https://hexagonmath.org/2612.00321).
 
 ## License
 
-The Lean files are under Apache-2.0, see [LICENSE](LICENSE). The paper (`Turnpike/paper/`) is
+The Lean files are under Apache-2.0, see [LICENSE](LICENSE). The paper (`paper/`) is
 under Apache-2.0 as well, and also under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), at your choice.
