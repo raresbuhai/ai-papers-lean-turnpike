@@ -43,21 +43,6 @@ many points on a line is in $\classP$. The classical problem, for sets of points
 case of lists without $0$. The known exact algorithms are exponential in the worst case or
 polynomial only in the size of the largest distance.
 
-A solution is encoded by the polynomial $P$ whose coefficients are the multiplicities of its
-points, and the input determines the product $h$ of $P$ with its reversal $\rev P$, a polynomial
-of possibly exponential degree with few nonzero coefficients. A semidefinite system built from
-these coefficients certifies that a differential $b(x)\,dx/(xh(x))$ has only simple poles, with
-real residues. The ellipsoid method and lattice basis reduction restrict the system to a subspace
-that keeps every integral solution vector, and yield a rational space $W$ of such polynomials $b$
-that contains, for every solution, the polynomial $b_P$ with $b_P/(xh)=(\log(P/\rev P))'$. The
-residues of $W$ generate a totally real number field, and an elementary bound on the number of
-nonreciprocal factors over totally real fields shows that $\dim W=O(\log n)$ and that the residues at $\dim W$
-roots of $h$ of total multiplicity $O(\log n)$ separate $W$. At a root of multiplicity $e$, the
-order of vanishing of $P$ is one of $0,\dots,e$, which gives a polynomial equation of degree $e+1$
-for the coordinates of $b_P$ in $W$. We derive these equations from the sparse data by linear
-algebra, without computing any root, and read off the polynomials $b_P$ of all solutions from the
-integer eigenvalues of a multiplication matrix of polynomial size.
-
 Both results are formalized in Lean~4 and checked with only the standard axioms.
 \end{abstract}
 
